@@ -149,6 +149,8 @@ const DESTINATIONS = [
   { name: "Iceland Ring Road, Iceland", lat: 64.9, lon: -18.2, href: "iceland-ring-road" },
   { name: "San Francisco, USA", lat: 37.77, lon: -122.42, href: "san-francisco" },
   { name: "Los Angeles, USA", lat: 34.05, lon: -118.24, href: "los-angeles" },
+  { name: "Chicago, USA", lat: 41.88, lon: -87.63, href: "chicago" },
+  { name: "Seattle, USA", lat: 47.61, lon: -122.33, href: "seattle" },
 ];
 
 // A click/hover within this angular radius of a destination pin counts as

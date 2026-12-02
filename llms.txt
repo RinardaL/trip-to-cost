@@ -1,6 +1,6 @@
 # TripToCost
 
-> TripToCost publishes complete, ready-to-go travel itineraries: day-by-day plans, culture guides, packing checklists, and insider tips for 152 destinations across the world. Every itinerary assumes Day 1 begins with airport arrival, states a real estimated budget upfront, and includes a "Need to Know" culture/etiquette section and a printable packing list.
+> TripToCost publishes complete, ready-to-go travel itineraries: day-by-day plans, culture guides, packing checklists, and insider tips for 154 destinations across the world. Every itinerary assumes Day 1 begins with airport arrival, states a real estimated budget upfront, and includes a "Need to Know" culture/etiquette section and a printable packing list.
 
 ## Seasonal guides
 - [Christmas Markets](https://triptocost.com/christmas-markets): 12 itineraries, prices per person
@@ -10,11 +10,11 @@
 - [Self-Drive Road Trips](https://triptocost.com/self-drive-trips): 16 itineraries by hire car, route and car costs, prices per person
 
 ## Country and region guides
-- [USA itineraries](https://triptocost.com/usa-itineraries): 16 trips, $500-$1,850 per person
+- [USA itineraries](https://triptocost.com/usa-itineraries): 17 trips, $500-$1,850 per person
 - [France itineraries](https://triptocost.com/france-itineraries): 10 trips, $480-$1,950 per person
 - [Spain itineraries](https://triptocost.com/spain-itineraries): 10 trips, $270-$1,600 per person
 - [Italy itineraries](https://triptocost.com/italy-itineraries): 9 trips, $540-$1,750 per person
-- [Japan itineraries](https://triptocost.com/japan-itineraries): 5 trips, $350-$1,900 per person
+- [Japan itineraries](https://triptocost.com/japan-itineraries): 6 trips, $350-$1,900 per person
 - [Switzerland itineraries](https://triptocost.com/switzerland-itineraries): 5 trips, $850-$2,600 per person
 - [China itineraries](https://triptocost.com/china-itineraries): 5 trips, $260-$720 per person
 - [Austria itineraries](https://triptocost.com/austria-itineraries): 5 trips, $480-$1,300 per person
@@ -36,7 +36,7 @@
 - [Belgium & Luxembourg itineraries](https://triptocost.com/belgium-luxembourg-itineraries): 3 trips, $500-$900 per person
 - [Mediterranean Islands itineraries](https://triptocost.com/mediterranean-islands-itineraries): 5 trips, $380-$1,500 per person
 - [South & Southeast Asia itineraries](https://triptocost.com/south-southeast-asia-itineraries): 7 trips, $270-$1,100 per person
-- [East Asia & Pacific itineraries](https://triptocost.com/east-asia-pacific-itineraries): 12 trips, $260-$1,900 per person
+- [East Asia & Pacific itineraries](https://triptocost.com/east-asia-pacific-itineraries): 13 trips, $260-$1,900 per person
 - [Middle East & Caucasus itineraries](https://triptocost.com/middle-east-caucasus-itineraries): 8 trips, $300-$1,450 per person
 - [North Africa itineraries](https://triptocost.com/north-africa-itineraries): 3 trips, $440-$1,300 per person
 - [East Africa & Indian Ocean itineraries](https://triptocost.com/east-africa-indian-ocean-itineraries): 3 trips, $720-$2,700 per person
@@ -82,6 +82,7 @@
 - [4 Days in Beijing: The Forbidden City, the Great Wall & the Hutongs](https://triptocost.com/beijing): 4 Days in Beijing, China, est. $300-520/person
 - [4 Days in Bergen: Bryggen, Fjords & the Fløibanen Funicular](https://triptocost.com/bergen): 4 Days in Bergen, Norway, est. $760-1,150/person
 - [4 Days in Bordeaux: Old Town, La Cité du Vin & Saint-Émilion](https://triptocost.com/bordeaux): 4 Days in Bordeaux, France, est. $600-940/person
+- [4 Days in Boston: An Itinerary and Budget for First-Timers](https://triptocost.com/boston): 4 Days in Boston, USA, est. $680-900/person
 - [4 Days in Cappadocia: Fairy Chimneys, Cave Towns & Sunrise Balloons](https://triptocost.com/cappadocia): 4 Days in Cappadocia, Turkey, est. $600-850/person
 - [4 Days in Chiang Mai: The Yi Peng Lantern Festival, Doi Suthep & the Old City](https://triptocost.com/chiang-mai): 4 Days in Chiang Mai, Thailand, est. $480-720/person
 - [4 Days in Colmar: Christmas Markets & Alsace Villages](https://triptocost.com/colmar): 4 Days in Colmar, France, est. $750-1,000/person
@@ -145,7 +146,6 @@
 
 ### Modern Cities
 
-- [7 Days in New York City: An Itinerary and Budget for First-Timers](https://triptocost.com/new-york-city): 7 Days in New York City, USA, est. $1,500-1,850/person
 - [3 Days in Brussels: Grand Place, Comics & the Atomium](https://triptocost.com/brussels): 3 Days in Brussels, Belgium, est. $650-900/person
 - [4 Days in Austin: An Itinerary and Budget for First-Timers](https://triptocost.com/austin): 4 Days in Austin, USA, est. $560-780/person
 - [4 Days in Berlin: Christmas Markets, Wall History & Museum Island](https://triptocost.com/berlin): 4 Days in Berlin, Germany, est. $520-800/person
@@ -165,6 +165,8 @@
 - [5 Days in Seoul: Palaces, Markets & Neon Nights](https://triptocost.com/seoul): 5 Days in Seoul, South Korea, est. $480-740/person
 - [5 Days in Shanghai: The Bund, Yu Garden & Zhujiajiao](https://triptocost.com/shanghai): 5 Days in Shanghai, China, est. $460-720/person
 - [5 Days in Stockholm: Gamla Stan, the Vasa Museum & the Archipelago](https://triptocost.com/stockholm): 5 Days in Stockholm, Sweden, est. $1,000-1,400/person
+- [5 Days in Tokyo: An Itinerary and Budget for First-Timers](https://triptocost.com/tokyo): 5 Days in Tokyo, Japan, est. $450-680/person
+- [7 Days in New York City: An Itinerary and Budget for First-Timers](https://triptocost.com/new-york-city): 7 Days in New York City, USA, est. $1,500-1,850/person
 
 ### Mountain Escapes
 

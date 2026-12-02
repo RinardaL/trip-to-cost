@@ -10,7 +10,7 @@
 - [Self-Drive Road Trips](https://triptocost.com/self-drive-trips): 16 itineraries by hire car, route and car costs, prices per person
 
 ## Country and region guides
-- [USA itineraries](https://triptocost.com/usa-itineraries): 16 trips, $500-$1,810 per person
+- [USA itineraries](https://triptocost.com/usa-itineraries): 16 trips, $500-$1,850 per person
 - [France itineraries](https://triptocost.com/france-itineraries): 10 trips, $480-$1,950 per person
 - [Spain itineraries](https://triptocost.com/spain-itineraries): 10 trips, $270-$1,600 per person
 - [Italy itineraries](https://triptocost.com/italy-itineraries): 9 trips, $540-$1,750 per person
@@ -145,7 +145,7 @@
 
 ### Modern Cities
 
-- [2 Days in New York City: A 48-Hour Itinerary](https://triptocost.com/new-york-city): 2 Days in New York City, USA, est. $650-850/person
+- [7 Days in New York City: An Itinerary and Budget for First-Timers](https://triptocost.com/new-york-city): 7 Days in New York City, USA, est. $1,500-1,850/person
 - [3 Days in Brussels: Grand Place, Comics & the Atomium](https://triptocost.com/brussels): 3 Days in Brussels, Belgium, est. $650-900/person
 - [4 Days in Austin: An Itinerary and Budget for First-Timers](https://triptocost.com/austin): 4 Days in Austin, USA, est. $560-780/person
 - [4 Days in Berlin: Christmas Markets, Wall History & Museum Island](https://triptocost.com/berlin): 4 Days in Berlin, Germany, est. $520-800/person

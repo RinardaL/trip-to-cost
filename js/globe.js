@@ -155,6 +155,8 @@ const DESTINATIONS = [
   { name: "Denver, USA", lat: 39.74, lon: -104.99, href: "denver" },
   { name: "Las Vegas, USA", lat: 36.17, lon: -115.14, href: "las-vegas" },
   { name: "Miami, USA", lat: 25.76, lon: -80.19, href: "miami" },
+  { name: "San Diego, USA", lat: 32.72, lon: -117.16, href: "san-diego" },
+  { name: "Washington, DC, USA", lat: 38.91, lon: -77.04, href: "washington-dc" },
 ];
 
 // A click/hover within this angular radius of a destination pin counts as

@@ -1,6 +1,6 @@
 # TripToCost
 
-> TripToCost publishes complete, ready-to-go travel itineraries: day-by-day plans, culture guides, packing checklists, and insider tips for 146 destinations across the world. Every itinerary assumes Day 1 begins with airport arrival, states a real estimated budget upfront, and includes a "Need to Know" culture/etiquette section and a printable packing list.
+> TripToCost publishes complete, ready-to-go travel itineraries: day-by-day plans, culture guides, packing checklists, and insider tips for 150 destinations across the world. Every itinerary assumes Day 1 begins with airport arrival, states a real estimated budget upfront, and includes a "Need to Know" culture/etiquette section and a printable packing list.
 
 ## Seasonal guides
 - [Christmas Markets](https://triptocost.com/christmas-markets): 12 itineraries, prices per person
@@ -10,7 +10,7 @@
 - [Self-Drive Road Trips](https://triptocost.com/self-drive-trips): 16 itineraries by hire car, route and car costs, prices per person
 
 ## Country and region guides
-- [USA itineraries](https://triptocost.com/usa-itineraries): 10 trips, $650-$1,810 per person
+- [USA itineraries](https://triptocost.com/usa-itineraries): 14 trips, $540-$1,810 per person
 - [France itineraries](https://triptocost.com/france-itineraries): 10 trips, $480-$1,950 per person
 - [Spain itineraries](https://triptocost.com/spain-itineraries): 10 trips, $270-$1,600 per person
 - [Italy itineraries](https://triptocost.com/italy-itineraries): 9 trips, $540-$1,750 per person
@@ -53,6 +53,7 @@
 - [4 Days in Formentera: Ses Illetes, Cala Saona & Cap de Barbaria](https://triptocost.com/formentera): 4 Days in Formentera, Spain, est. $430-650/person
 - [4 Days in Gran Canaria: Las Palmas, Roque Nublo & the Maspalomas Dunes](https://triptocost.com/gran-canaria): 4 Days in Gran Canaria, Spain, est. $300-500/person
 - [4 Days in Málaga: The Alcazaba, Picasso & Winter Sun](https://triptocost.com/malaga): 4 Days in Málaga, Spain, est. $300-520/person
+- [4 Days in Miami: An Itinerary and Budget for First-Timers](https://triptocost.com/miami): 4 Days in Miami, USA, est. $540-780/person
 - [4 Days in Milos: Sarakiniko's White Rocks, Klima & the Kleftiko Caves](https://triptocost.com/milos): 4 Days in Milos, Greece, est. $900-1,200/person
 - [4 Days in Sarandë: Butrint, Ksamil & the Blue Eye](https://triptocost.com/saranda): 4 Days in Sarandë, Albania, est. $300-500/person
 - [4 Days in Sharm el-Sheikh: Reefs, Ras Mohammed & the Old Market](https://triptocost.com/sharm-el-sheikh): 4 Days in Sharm el-Sheikh, Egypt, est. $300-500/person
@@ -65,10 +66,10 @@
 - [6 Days in Crete, Greece: Knossos, the Samaria Gorge & Balos Lagoon](https://triptocost.com/crete): 6 Days in Crete, Greece, est. $850-1,150/person
 - [6 Days in Thailand: Bangkok & Phuket Island](https://triptocost.com/bangkok-phuket): 6 Days in Bangkok & Phuket, Thailand, est. $750-1,050/person
 - [7 Days in Amalfi Coast on a Budget](https://triptocost.com/amalfi-coast): 7 Days in Amalfi Coast, Italy, est. $950-1,450/person
+- [7 Days in Bali: A Wellness & Solo Travel Itinerary](https://triptocost.com/bali): 7 Days in Bali, Indonesia, est. $700-1,000/person
 - [7 Days in Nice & the French Riviera](https://triptocost.com/nice): 7 Days in Nice, France, est. $1,250-1,950/person
 - [7 Days in Thailand: Bangkok to the Andaman Coast](https://triptocost.com/thailand): 7 Days in Bangkok & Andaman Coast, Thailand, est. $800-1,100/person
 - [7 Days in the Canary Islands: Tenerife's Volcanoes to Lanzarote's Lava Fields](https://triptocost.com/canary-islands): 7 Days in Canary Islands, Spain, est. $1,200-1,600/person
-- [7 Days in Bali: A Wellness & Solo Travel Itinerary](https://triptocost.com/bali): 7 Days in Bali, Indonesia, est. $700-1,000/person
 
 ### Historic Old Towns
 
@@ -144,11 +145,14 @@
 
 - [2 Days in New York City: A 48-Hour Itinerary](https://triptocost.com/new-york-city): 2 Days in New York City, USA, est. $650-850/person
 - [3 Days in Brussels: Grand Place, Comics & the Atomium](https://triptocost.com/brussels): 3 Days in Brussels, Belgium, est. $650-900/person
+- [4 Days in Austin: An Itinerary and Budget for First-Timers](https://triptocost.com/austin): 4 Days in Austin, USA, est. $560-780/person
 - [4 Days in Berlin: Christmas Markets, Wall History & Museum Island](https://triptocost.com/berlin): 4 Days in Berlin, Germany, est. $520-800/person
 - [4 Days in Chicago: An Itinerary and Budget for First-Timers](https://triptocost.com/chicago): 4 Days in Chicago, USA, est. $700-920/person
 - [4 Days in Chongqing: Hotpot, Hongyadong & Dazu Carvings](https://triptocost.com/chongqing): 4 Days in Chongqing, China, est. $300-460/person
 - [4 Days in Copenhagen: Tivoli Christmas, Nyhavn Lights & Danish Design](https://triptocost.com/copenhagen): 4 Days in Copenhagen, Denmark, est. $830-1,300/person
+- [4 Days in Denver: An Itinerary and Budget for First-Timers](https://triptocost.com/denver): 4 Days in Denver, USA, est. $650-870/person
 - [4 Days in Dubai: Burj Khalifa, Old Dubai & the Desert](https://triptocost.com/dubai): 4 Days in Dubai, United Arab Emirates, est. $450-700/person
+- [4 Days in Las Vegas: An Itinerary and Budget for First-Timers](https://triptocost.com/las-vegas): 4 Days in Las Vegas, USA, est. $600-840/person
 - [4 Days in Milan: Duomo, Navigli & Brera](https://triptocost.com/milano): 4 Days in Milan, Italy, est. $650-850/person
 - [4 Days in Oslo: Opera House, Vigeland & Viking Heritage](https://triptocost.com/oslo): 4 Days in Oslo, Norway, est. $720-1,040/person
 - [4 Days in San Francisco: An Itinerary and Budget for First-Timers](https://triptocost.com/san-francisco): 4 Days in San Francisco, USA, est. $800-1,050/person

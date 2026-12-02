@@ -1105,6 +1105,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://triptocost.com/austin</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://triptocost.com/denver</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://triptocost.com/las-vegas</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://triptocost.com/miami</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://triptocost.com/about</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>yearly</changefreq>

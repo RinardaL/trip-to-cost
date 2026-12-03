@@ -3013,3 +3013,15 @@ strong, b { font-weight: 600; }
   .day-item:not(.open) .day-number, .day-item:not(.open) .day-number::before { font-size: 1.5rem; }
   .day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { font-size: 0.96rem; }
 }
+/* Collapsed days: a more compact size */
+.day-item:not(.open) .day-header { gap: 4px; padding: 16px 24px; }
+.day-item:not(.open) .day-number, .day-item:not(.open) .day-number::before { font-size: 1.35rem; }
+.day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { font-size: 0.92rem; margin-bottom: 2px; }
+.day-item:not(.open) .day-header-text span { font-size: 0.84rem; line-height: 1.45; }
+.day-item:not(.open) .day-chevron { width: 26px; height: 26px; margin-top: 2px; }
+.day-item:not(.open) .day-chevron::before { width: 7px; height: 7px; }
+@media (max-width: 560px) {
+  .day-item:not(.open) .day-header { padding: 14px 12px; }
+  .day-item:not(.open) .day-number, .day-item:not(.open) .day-number::before { font-size: 1.22rem; }
+  .day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { font-size: 0.9rem; }
+}

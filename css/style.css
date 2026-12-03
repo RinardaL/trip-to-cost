@@ -2942,3 +2942,74 @@ strong, b { font-weight: 600; }
 }
 @media print { .block-hours { display: inline; margin-left: 6px; } }
 @media (max-width: 560px) { .block-time { top: auto; left: auto; padding-left: 2px; } }
+
+/* Day headers, Dec 2026: arch-shaped "Day N" tile, a dotted line linking the days, a round toggle */
+.day-list { position: relative; }
+.day-list::before { content: ""; position: absolute; left: 50px; top: 24px; bottom: 24px; width: 2px; background: repeating-linear-gradient(to bottom, var(--mint) 0 6px, transparent 6px 11px); z-index: 0; }
+.day-list > .day-item { position: relative; z-index: 1; transition: box-shadow var(--dur-fast) ease, transform var(--dur-fast) ease; }
+.day-list > .day-item:hover { box-shadow: var(--shadow-md); }
+.day-item.open { box-shadow: var(--shadow-md); }
+.day-header { gap: 20px; padding: 18px 24px; }
+.day-number {
+  width: 54px; height: 62px; flex-direction: column; gap: 1px;
+  border-radius: 27px 27px 4px 4px;
+  background: var(--emerald-dark); color: #fff;
+  font-size: 1.35rem; line-height: 1;
+  box-shadow: 0 4px 12px rgba(6, 78, 59, 0.22);
+}
+.day-number::before { content: "Day"; font-family: var(--font-body); font-size: 0.6rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mint); }
+.day-header:hover .day-number { background: var(--emerald); color: #fff; }
+.day-item.open .day-number { background: var(--mint-dark); }
+.day-item.open .day-number::before { color: #F6EBD3; }
+.day-header-text h3 { font-size: 1.12rem; line-height: 1.3; margin-bottom: 3px; }
+.day-header-text span { line-height: 1.5; }
+.day-chevron {
+  flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line); background: var(--cream); color: var(--emerald-dark);
+  font-size: 1rem; line-height: 1;
+}
+.day-header:hover .day-chevron { border-color: var(--mint); }
+.day-item.open .day-chevron { background: var(--emerald-dark); border-color: var(--emerald-dark); color: #fff; }
+@media (max-width: 560px) {
+  .day-list::before { left: 38px; }
+  .day-header { gap: 14px; padding: 14px 14px; }
+  .day-number { width: 46px; height: 54px; border-radius: 23px 23px 4px 4px; font-size: 1.2rem; }
+  .day-header-text h3 { font-size: 1.02rem; }
+  .day-chevron { width: 30px; height: 30px; }
+}
+@media print { .day-list::before { display: none; } .day-number { box-shadow: none; } }
+.day-chevron { font-size: 0; }
+.day-chevron::before { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-top: -4px; }
+
+/* Collapsed days: centred text between thin rules on the green section (open days keep the white card) */
+.day-list { gap: 0; }
+.day-list::before { display: none; }
+.day-list > .day-item:not(.open) { background: transparent; border: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.26); box-shadow: none; }
+.day-list > .day-item:first-child:not(.open) { border-top: 1px solid rgba(255, 255, 255, 0.26); }
+.day-list > .day-item.open { margin: 18px 0; }
+.day-list > .day-item:not(.open):hover { background: rgba(255, 255, 255, 0.04); box-shadow: none; }
+.day-item:not(.open) .day-header { flex-direction: column; justify-content: center; text-align: center; gap: 6px; padding: 24px 28px; }
+.day-item:not(.open) .day-header:hover { background: transparent; }
+.day-item:not(.open) .day-number { width: auto; height: auto; flex-direction: row; gap: 6px; background: none; box-shadow: none; border-radius: 0; color: var(--mint); font-family: var(--font-body); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; }
+.day-item:not(.open) .day-number::before { font-size: 0.78rem; color: var(--mint); }
+.day-item:not(.open) .day-header:hover .day-number { background: none; color: #F6EBD3; }
+.day-item:not(.open) .day-header-text { flex: none; max-width: 760px; }
+.day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { color: #fff; font-size: 1.22rem; }
+.day-item:not(.open) .day-header-text span { color: rgba(255, 255, 255, 0.78); }
+.day-item:not(.open) .day-chevron { background: transparent; border-color: rgba(255, 255, 255, 0.35); color: #fff; width: 30px; height: 30px; margin-top: 4px; }
+.day-item:not(.open) .day-header:hover .day-chevron { border-color: var(--mint); color: var(--mint); }
+@media (max-width: 560px) {
+  .day-item:not(.open) .day-header { padding: 20px 14px; }
+  .day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { font-size: 1.08rem; }
+}
+@media print { .day-list > .day-item:not(.open) { border-color: #ccc; } .day-item:not(.open) .day-header-text h3, .day-item:not(.open) .day-header-text span { color: #222; } }
+/* Collapsed days: "Day N" is the heading, the old title and summary read as the text under it */
+.day-item:not(.open) .day-number, .day-item:not(.open) .day-number::before { font-family: var(--font-display); font-size: 1.75rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none; color: #fff; line-height: 1.15; }
+.day-item:not(.open) .day-header:hover .day-number, .day-item:not(.open) .day-header:hover .day-number::before { color: var(--mint); }
+.day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { font-family: var(--font-body); font-size: 1rem; font-weight: 600; color: var(--mint); margin-bottom: 4px; }
+.day-item:not(.open) .day-header-text span { font-size: 0.9rem; color: rgba(255, 255, 255, 0.8); }
+@media (max-width: 560px) {
+  .day-item:not(.open) .day-number, .day-item:not(.open) .day-number::before { font-size: 1.5rem; }
+  .day-item:not(.open) .day-header-text h3, .is-christmas-page .day-item:not(.open) .day-header-text h3 { font-size: 0.96rem; }
+}

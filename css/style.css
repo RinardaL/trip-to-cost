@@ -3070,3 +3070,7 @@ strong, b { font-weight: 600; }
 }
 @media print { .duration-cost { border-color: #ccc; } .dl-price, .dl-days { color: #222; } }
 .duration-cost-foot { border-top: 0; padding-top: 6px; }
+/* The days row is removed: the budget cells below select the trip length */
+.duration-picker .duration-options { display: none; }
+.duration-picker { margin-bottom: 10px; }
+.duration-picker-label { margin-bottom: 0; }

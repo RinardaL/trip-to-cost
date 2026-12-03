@@ -1,6 +1,6 @@
 # TripToCost
 
-> TripToCost publishes complete, ready-to-go travel itineraries: day-by-day plans, culture guides, packing checklists, and insider tips for 156 destinations across the world. Every itinerary assumes Day 1 begins with airport arrival, states a real estimated budget upfront, and includes a "Need to Know" culture/etiquette section and a printable packing list.
+> TripToCost publishes complete, ready-to-go travel itineraries: day-by-day plans, culture guides, packing checklists, and insider tips for 158 destinations across the world. Every itinerary assumes Day 1 begins with airport arrival, states a real estimated budget upfront, and includes a "Need to Know" culture/etiquette section and a printable packing list.
 
 ## Seasonal guides
 - [Christmas Markets](https://triptocost.com/christmas-markets): 12 itineraries, prices per person
@@ -10,7 +10,7 @@
 - [Self-Drive Road Trips](https://triptocost.com/self-drive-trips): 16 itineraries by hire car, route and car costs, prices per person
 
 ## Country and region guides
-- [USA itineraries](https://triptocost.com/usa-itineraries): 17 trips, $500-$1,850 per person
+- [USA itineraries](https://triptocost.com/usa-itineraries): 18 trips, $500-$1,850 per person
 - [France itineraries](https://triptocost.com/france-itineraries): 10 trips, $480-$1,950 per person
 - [Spain itineraries](https://triptocost.com/spain-itineraries): 10 trips, $270-$1,600 per person
 - [Italy itineraries](https://triptocost.com/italy-itineraries): 9 trips, $540-$1,750 per person
@@ -35,7 +35,7 @@
 - [Britain & Ireland itineraries](https://triptocost.com/britain-ireland-itineraries): 6 trips, $450-$1,410 per person
 - [Belgium & Luxembourg itineraries](https://triptocost.com/belgium-luxembourg-itineraries): 3 trips, $500-$900 per person
 - [Mediterranean Islands itineraries](https://triptocost.com/mediterranean-islands-itineraries): 5 trips, $380-$1,500 per person
-- [South & Southeast Asia itineraries](https://triptocost.com/south-southeast-asia-itineraries): 7 trips, $270-$1,100 per person
+- [South & Southeast Asia itineraries](https://triptocost.com/south-southeast-asia-itineraries): 8 trips, $270-$1,100 per person
 - [East Asia & Pacific itineraries](https://triptocost.com/east-asia-pacific-itineraries): 13 trips, $260-$1,900 per person
 - [Middle East & Caucasus itineraries](https://triptocost.com/middle-east-caucasus-itineraries): 8 trips, $300-$1,450 per person
 - [North Africa itineraries](https://triptocost.com/north-africa-itineraries): 3 trips, $440-$1,300 per person
@@ -119,6 +119,7 @@
 - [7 Days in Egypt: Cairo & a Nile Cruise from Luxor to Aswan](https://triptocost.com/egypt): 7 Days in Cairo, Egypt, est. $850-1,300/person
 - [7 Days in Lisbon: A Local Highlights Itinerary](https://triptocost.com/lisbon): 7 Days in Lisbon, Portugal, est. $750-1,150/person
 - [7 Days in Tokyo & Kyoto: A Hidden Gems Itinerary](https://triptocost.com/tokyo-kyoto): 7 Days in Tokyo & Kyoto, Japan, est. $1,400-1,900/person
+- [7 Days in Vietnam: An Itinerary and Budget for First-Timers](https://triptocost.com/vietnam): 7 Days in Vietnam, est. $500-850/person
 
 ### Lakes & Nature
 
@@ -202,6 +203,7 @@
 - [4 Days in Bardenas Reales: Desert Badlands, Olite & Ujué](https://triptocost.com/bardenas-reales): 4 Days in Bardenas Reales, Spain, est. $430-640/person
 - [4 Days in the Scottish Highlands: A Self-Drive Road Trip](https://triptocost.com/scottish-highlands): 4 Days in Scottish Highlands, Scotland, est. $450-680/person
 - [4 Days in Valensole: A Provence Lavender Fields Road Trip](https://triptocost.com/valensole): 4 Days in Valensole, France, est. $720-1,080/person
+- [4 Days in Yellowstone: A Self-Drive Itinerary and Budget](https://triptocost.com/yellowstone): 4-day self-drive road trip in Yellowstone National Park, USA, est. $700-1,150/person
 - [5 Days in Iceland: Golden Circle, South Coast & the Northern Lights](https://triptocost.com/iceland): 5 Days in Iceland, est. $1,350-2,050/person
 - [5 Days in the Lofoten Islands: Reinebringen, Reine & the Midnight Sun](https://triptocost.com/lofoten): 5 Days in Lofoten Islands, Norway, est. $1,600-2,200/person
 - [5 Days in Zhangjiajie: Avatar Mountains, Glass Bridge & Fenghuang Ancient Town](https://triptocost.com/zhangjiajie): 5 Days in Zhangjiajie, China, est. $380-570/person

@@ -161,6 +161,8 @@ const DESTINATIONS = [
   { name: "Boston, USA", lat: 42.36, lon: -71.06, href: "boston" },
   { name: "Costa Rica", lat: 10.3, lon: -84.8, href: "costa-rica" },
   { name: "Mexico City, Mexico", lat: 19.43, lon: -99.13, href: "mexico-city" },
+  { name: "Yellowstone National Park, USA", lat: 44.43, lon: -110.59, href: "yellowstone" },
+  { name: "Vietnam", lat: 16.05, lon: 108.2, href: "vietnam" },
 ];
 
 // A click/hover within this angular radius of a destination pin counts as

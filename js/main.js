@@ -2325,7 +2325,7 @@ function initWanderList() {
   const whatsNew = document.getElementById("whatsNew");
   const seasonSection = document.getElementById("season");
   if (whatsNew && seasonSection) {
-    const WN_KEY = "wanderlist_whatsnew_munich";
+    const WN_KEY = "wanderlist_whatsnew_usa_cities";
     let dismissed = false;
     try { dismissed = sessionStorage.getItem(WN_KEY) === "1"; } catch (e) {}
     const hideWhatsNew = (remember) => {

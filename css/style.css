@@ -3069,3 +3069,4 @@ strong, b { font-weight: 600; }
   .duration-cost-foot { padding: 12px 2px 14px; }
 }
 @media print { .duration-cost { border-color: #ccc; } .dl-price, .dl-days { color: #222; } }
+.duration-cost-foot { border-top: 0; padding-top: 6px; }

@@ -3356,3 +3356,63 @@ a, a:hover, a:focus-visible, button, button:hover,
 .footer-contact a, .hub-editorial a, .xm-links a, .xm-item strong, .cost-faq p a, .cost-faq .cost-more a,
 .read-more, .cmp-remove { text-decoration: none !important; }
 .nav-surprise::after, .text-action::after, .nav-links a::after { display: none !important; }
+
+/* ===========================================================
+   One button style everywhere: tan pill, dark uppercase label
+   (ghost variant: same tan, no fill, like the Filter button)
+   =========================================================== */
+:root { --btn-tan: #A79574; --btn-tan-dark: #94835F; --btn-ink: #2B2924; }
+.btn, .btn-primary, .btn-secondary, .btn-outline, .btn-ghost, .btn-sm,
+.pill-btn, .pill-primary, .cmp-go, .hero .search-bar button.btn-primary,
+.trip-card .trip-meta .btn, .trip-card .trip-meta .btn.btn-outline,
+.compare-tools .pill-btn, .meta-actions .pill-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  padding: 11px 26px; min-height: 40px;
+  background: var(--btn-tan) !important; color: var(--btn-ink) !important;
+  border: 0 !important; border-radius: 999px !important; box-shadow: none !important;
+  font-family: var(--font-body); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; line-height: 1.2;
+  text-decoration: none !important; white-space: nowrap; cursor: pointer;
+  backdrop-filter: none; transform: none;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.btn:hover, .btn-primary:hover, .btn-secondary:hover, .btn-outline:hover, .btn-ghost:hover, .btn-sm:hover,
+.pill-btn:hover, .pill-primary:hover, .cmp-go:hover, .hero .search-bar button.btn-primary:hover, .hero .search-bar button.btn-primary:focus-visible,
+.trip-card .trip-meta .btn:hover, .trip-card .trip-meta .btn:focus-visible {
+  background: var(--btn-tan-dark) !important; color: var(--btn-ink) !important; transform: none;
+}
+.btn:active, .pill-btn:active, .cmp-go:active { background: #857553 !important; transform: scale(0.98); }
+.btn-secondary::before, .trip-card .trip-meta .btn::after { content: none !important; }
+.btn-sm { padding: 9px 20px; min-height: 36px; font-size: 0.76rem; }
+.hero .search-bar button.btn-primary { height: 48px; padding: 0 26px; }
+.hero .search-bar button.btn-primary::after { display: none; }
+.hero .search-bar button.btn-primary svg { color: var(--btn-ink); }
+.trip-card .trip-meta .btn { width: 100%; }
+.trip-card.has-badge .trip-meta { justify-content: stretch; }
+
+/* ghost: tan text on the page background, like "Filter" */
+.pill-ghost, .card-compare, .my-acts-add, .cz-foot .pill-ghost, .meta-actions .pill-ghost, .compare-tools .pill-ghost {
+  background: transparent !important; color: var(--btn-tan) !important; border: 0 !important; box-shadow: none !important;
+  font-size: 0.8rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.pill-ghost:hover, .card-compare:hover, .my-acts-add:hover { background: rgba(167, 149, 116, 0.14) !important; color: var(--btn-tan-dark) !important; }
+.pill-ghost.is-on, .card-compare.is-on { background: var(--btn-tan) !important; color: var(--btn-ink) !important; }
+.filter-dropdown-btn { letter-spacing: 0.08em; text-transform: uppercase; }
+.cmp-chip button, .card-heart, .cz-x { box-shadow: none; }
+.cmp-go.is-disabled { opacity: 0.5; }
+.cz-seg button { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.72rem; }
+.cz-seg button.is-on { color: var(--btn-ink); }
+@media (max-width: 600px) { .hero .search-bar button.btn-primary { padding: 0 18px; } }
+
+/* Display font: elegant high-contrast serif (headings), Inter stays for body and labels */
+:root { --font-display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif; }
+h1, h2, h3, h4, .hero h1, .hero-stats strong, .cz-head h2, .cz-total strong, .cmp-big { font-family: var(--font-display); font-size-adjust: 0.46; }
+h1, .hero h1 { font-weight: 500; letter-spacing: -0.015em; }
+h2, h3, h4 { font-weight: 600; letter-spacing: 0; }
+.cz-total strong, .cmp-big { font-weight: 600; }
+.site-header .logo { font-family: var(--font-display); font-weight: 600; font-size: 1.6rem; letter-spacing: 0; }
+.text-action, button.text-action {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
+  color: var(--btn-tan) !important; background: transparent; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.text-action:hover, .text-action:focus-visible { background: rgba(167, 149, 116, 0.16); color: var(--btn-tan-dark) !important; }
+.text-action.is-saved { background: var(--btn-tan); color: var(--btn-ink) !important; }

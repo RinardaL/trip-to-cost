@@ -3432,3 +3432,13 @@ h2, h3, h4 { font-weight: 600; letter-spacing: 0; }
     padding: 20px calc(24px + 20px) calc(56px + var(--bar-h, 0px));
   }
 }
+
+/* No empty strip above the cover photo: it starts right under the header, breadcrumb sits on the photo */
+.breadcrumb:has(+ .itinerary-hero) { position: relative; top: 18px; z-index: 5; height: 0; padding: 0 24px; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55); }
+.breadcrumb:has(+ .itinerary-hero) a { color: #fff; }
+.itinerary-hero { padding-top: 0; }
+.itinerary-hero .itinerary-cover::before {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 130px),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.62) 34%, rgba(0, 0, 0, 0.14) 72%, rgba(0, 0, 0, 0) 100%);
+}

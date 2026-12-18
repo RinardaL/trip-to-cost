@@ -488,9 +488,20 @@
     }
   }
 
+  /* ---------- Itinerary cover: photo continues behind the facts bar ---------- */
+  function syncCover() {
+    const hero = $(".itinerary-hero"), bar = $(".itinerary-meta-bar");
+    if (!hero || !bar) return;
+    const set = () => hero.style.setProperty("--bar-h", bar.offsetHeight + "px");
+    set();
+    if (window.ResizeObserver) new ResizeObserver(set).observe(bar);
+    window.addEventListener("resize", set);
+  }
+
   /* ---------- Boot ---------- */
   function boot() {
     enhanceNav();
+    syncCover();
     enhanceHero();
     enhanceAllCards();
     ensureTray();

@@ -3515,3 +3515,15 @@ h2, h3, h4 { font-weight: 500; letter-spacing: -0.005em; }
 /* Lighter weights: table headers and default bold elements */
 th, strong, b, dt { font-weight: 500; }
 h1, h2, h3, h4, h5, h6 { font-weight: 500; }
+
+/* Header never changes while scrolling: same solid green everywhere, no blur, no shadow, no resize */
+.site-header, .site-header.scrolled, .home-page .site-header, .home-page .site-header:not(.is-solid), .home-page .site-header.is-solid, .home-page .site-header:not(.is-solid):has(.nav-links.mobile-open) {
+  background: var(--emerald-dark) !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: none !important;
+}
+.site-header.scrolled .nav { height: 76px; }
+.home-page .site-header.is-solid .logo, .home-page .site-header.is-solid .nav-links a, .home-page .site-header.is-solid .nav-surprise, .home-page .site-header.is-solid .icon-btn, .home-page .site-header.is-solid .nav-dropdown .filter-dropdown-btn { color: #fff; }
+.home-page .site-header.is-solid .nav-toggle span { background: #fff; }
+.home-page .site-header.is-solid .logo-mark { background-color: transparent; box-shadow: none; }

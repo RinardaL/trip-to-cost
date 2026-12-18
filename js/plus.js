@@ -498,9 +498,32 @@
     window.addEventListener("resize", set);
   }
 
+  /* ---------- Trip length: short text + info tooltip ---------- */
+  function enhanceDuration() {
+    const label = $(".duration-picker-label");
+    if (!label || label.dataset.plus) return;
+    const foot = $(".duration-cost-foot");
+    if (!foot && !document.querySelector(".duration-cost")) { return false; }
+    label.dataset.plus = "1";
+    const long = (foot && foot.dataset.long) || (foot && foot.textContent.trim()) ||
+      "Estimates per person, based on this trip's budget range: lodging, meals, local transport and activities, excluding international flights. The lower figure is the cheapest way to do it, the higher one a more comfortable version. Real costs vary with season and spending habits.";
+    label.textContent = "Choose your trip length";
+    if (foot) { foot.dataset.long = long; foot.textContent = "Per person, flights not included."; }
+    const wrap = document.createElement("span");
+    wrap.className = "info-tip";
+    wrap.innerHTML = '<button type="button" class="info-tip-btn" aria-label="How these prices are estimated" aria-expanded="false" aria-describedby="durTip">i</button><span class="info-tip-pop" role="tooltip" id="durTip"></span>';
+    $(".info-tip-pop", wrap).textContent = long;
+    label.insertAdjacentElement("afterend", wrap);
+    const btn = $(".info-tip-btn", wrap);
+    btn.addEventListener("click", (e) => { e.stopPropagation(); const o = wrap.classList.toggle("is-open"); btn.setAttribute("aria-expanded", String(o)); });
+    document.addEventListener("click", (e) => { if (!wrap.contains(e.target)) { wrap.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); } });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { wrap.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); btn.blur(); } });
+  }
+
   /* ---------- Boot ---------- */
   function boot() {
     enhanceNav();
+    if (enhanceDuration() === false) window.addEventListener("load", enhanceDuration);
     syncCover();
     enhanceHero();
     enhanceAllCards();

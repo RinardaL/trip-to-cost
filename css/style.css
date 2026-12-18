@@ -3442,3 +3442,84 @@ h2, h3, h4 { font-weight: 600; letter-spacing: 0; }
     linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 130px),
     linear-gradient(0deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.62) 34%, rgba(0, 0, 0, 0.14) 72%, rgba(0, 0, 0, 0) 100%);
 }
+
+/* ===========================================================
+   Itinerary navigation + trip length: ivory / forest green / gold
+   Inter for the interface, Bodoni Moda for major headings
+   =========================================================== */
+:root { --ivory: #F2EFE9; --forest: #0B493D; --gold: #C5A46D; --gold-ink: #8A6A2E; --card-line: rgba(197, 164, 109, 0.38); --font-display: "Bodoni Moda", "Didot", Georgia, "Times New Roman", serif; }
+h1, h2, h3, h4, .hero h1, .hero-stats strong, .cz-head h2, .cz-total strong, .cmp-big, .site-header .logo { font-size-adjust: none; }
+h1, .hero h1 { font-weight: 500; letter-spacing: -0.02em; }
+h2, h3, h4 { font-weight: 600; letter-spacing: -0.005em; }
+.site-header .logo { font-size: 1.45rem; font-weight: 600; }
+
+/* ----- Tabs: rounded pills, forest green when active ----- */
+.tab-nav {
+  gap: 6px; padding: 8px; margin-top: 40px; background: var(--ivory);
+  border: 1px solid var(--card-line); border-radius: 999px; box-shadow: 0 6px 20px rgba(11, 73, 61, 0.10);
+}
+.tab-nav::after { display: none !important; }
+.tab-indicator { display: none; }
+.tab-btn {
+  flex: 0 0 auto; padding: 12px 22px; border: 0; border-radius: 999px; margin: 0; background: transparent;
+  color: var(--forest); font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.01em;
+  transition: background 0.22s ease, color 0.22s ease, transform 0.15s ease;
+}
+.tab-btn:hover { background: #fff; color: var(--forest); }
+.tab-btn.active, .tab-btn.active:hover { background: var(--forest); color: #fff; }
+.tab-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 720px) {
+  .tab-nav { margin-top: 28px; padding: 6px; }
+  .tab-btn { padding: 11px 16px; font-size: 0.84rem; }
+}
+
+/* ----- Trip length: one ivory panel with a card per length ----- */
+.duration-picker {
+  display: flex; align-items: center; gap: 10px; margin: 0; padding: 22px 26px 6px;
+  background: var(--ivory); border: 0; border-radius: 24px 24px 0 0;
+}
+.duration-picker-label { margin: 0; font-family: var(--font-body); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--forest); }
+.duration-note {
+  margin: 0; padding: 4px 26px 0; background: var(--ivory); border: 0; border-radius: 0; color: var(--forest); font-size: 0.86rem;
+}
+.duration-note a { color: var(--forest); font-weight: 600; cursor: pointer; }
+.duration-cost { margin: 0 0 32px; padding: 14px 26px 22px; background: var(--ivory); border: 0; border-radius: 0 0 24px 24px; }
+.duration-ladder { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)) !important; gap: 12px; margin: 0; overflow: visible; }
+.duration-ladder-cell {
+  display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 0; margin: 0; padding: 16px 10px 15px;
+  background: #fff; border: 1px solid var(--card-line) !important; border-radius: 16px; box-shadow: none; text-align: center; cursor: pointer;
+  transition: transform 0.2s var(--ease-premium), border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+.duration-ladder-cell:hover { background: #fff; border-color: var(--gold) !important; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(11, 73, 61, 0.12); }
+.duration-ladder-cell.active, .duration-ladder-cell.active:hover { background: var(--forest); border-color: var(--forest) !important; box-shadow: 0 10px 22px rgba(11, 73, 61, 0.28); transform: none; }
+.duration-ladder-cell:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.dl-days { font-family: var(--font-body); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-ink); }
+.dl-price { font-family: var(--font-body); font-size: 1.02rem; font-weight: 600; letter-spacing: -0.01em; color: var(--forest); white-space: nowrap; }
+.duration-ladder-cell::after { content: "per person"; font-size: 0.68rem; color: #6E7B75; }
+.duration-ladder-cell.active .dl-days { color: #E4CE9F; }
+.duration-ladder-cell.active .dl-price { color: #fff; }
+.duration-ladder-cell.active::after { color: rgba(255, 255, 255, 0.72); }
+.duration-cost-foot { margin: 0; padding: 14px 2px 0; font-size: 0.78rem; line-height: 1.5; color: #5E6B66; border: 0; }
+@media (max-width: 720px) {
+  .duration-picker { padding: 18px 18px 4px; border-radius: 20px 20px 0 0; }
+  .duration-note { padding: 4px 18px 0; }
+  .duration-cost { padding: 12px 18px 18px; border-radius: 0 0 20px 20px; }
+  .duration-ladder { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)) !important; gap: 10px; }
+}
+
+/* ----- Info tooltip ----- */
+.info-tip { position: relative; display: inline-flex; }
+.info-tip-btn {
+  display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 1.5px solid var(--gold); border-radius: 50%;
+  background: transparent; color: var(--gold-ink); font: 700 0.76rem/1 var(--font-body); cursor: pointer; transition: background 0.2s ease, color 0.2s ease;
+}
+.info-tip-btn:hover, .info-tip-btn[aria-expanded="true"] { background: var(--gold); color: #fff; }
+.info-tip-btn:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
+.info-tip-pop {
+  position: absolute; left: 50%; top: calc(100% + 10px); z-index: 30; width: min(320px, 78vw); padding: 13px 15px; transform: translate(-50%, 4px);
+  background: var(--forest); color: #fff; border-radius: 14px; box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+  font: 400 0.8rem/1.5 var(--font-body); letter-spacing: 0; text-transform: none; text-align: left;
+  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+}
+.info-tip:hover .info-tip-pop, .info-tip.is-open .info-tip-pop, .info-tip:focus-within .info-tip-pop { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; }
+@media (max-width: 560px) { .info-tip { position: static; } .info-tip-pop { left: 18px; right: 18px; width: auto; transform: translateY(4px); } .info-tip:hover .info-tip-pop, .info-tip.is-open .info-tip-pop, .info-tip:focus-within .info-tip-pop { transform: none; } .duration-picker { position: relative; } }

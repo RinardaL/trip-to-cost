@@ -1623,7 +1623,7 @@ function initWanderList() {
   }
 
   /* ---------- Itinerary: block paragraphs show at most 3 lines, the rest folds behind "Read more" ---------- */
-  document.querySelectorAll(".block-content p").forEach((p) => {
+  document.querySelectorAll(".block-content p, .info-narrow p").forEach((p) => {
     p.classList.add("is-clamped");
     const btn = document.createElement("button");
     btn.type = "button";

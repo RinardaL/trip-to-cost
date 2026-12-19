@@ -3610,3 +3610,5 @@ h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
 .hub-grid .trip-card[data-plus] .card-heart, .hub-grid .trip-card[data-plus] .card-compare { width: 32px; height: 32px; top: 10px; }
 .hub-grid .trip-card[data-plus] .card-heart { right: 10px; } .hub-grid .trip-card[data-plus] .card-compare { left: 10px; }
 .trip-card[data-plus] .card-heart:not(.is-saved) svg path { fill: none; stroke: currentColor; stroke-width: 2; }
+.info-narrow p.is-clamped { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; margin-bottom: 4px; }
+@media print { .info-narrow p.is-clamped { display: block; overflow: visible; } }

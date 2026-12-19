@@ -3666,3 +3666,8 @@ h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
 /* Season heading: same regular style as the other section headings */
 .season-section .section-head .season-heading { color: var(--emerald-dark); font-weight: 400; max-width: none; }
 .season-section .section-head .season-sub { color: var(--text-muted, #5F6B66); }
+
+/* Section headings and intro lines stay on one line on desktop */
+@media (min-width: 961px) {
+  .section-head, .section-head h2, .section-head p, .season-section .section-head .season-sub { max-width: none !important; }
+}

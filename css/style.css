@@ -3527,3 +3527,86 @@ h1, h2, h3, h4, h5, h6 { font-weight: 500; }
 .home-page .site-header.is-solid .logo, .home-page .site-header.is-solid .nav-links a, .home-page .site-header.is-solid .nav-surprise, .home-page .site-header.is-solid .icon-btn, .home-page .site-header.is-solid .nav-dropdown .filter-dropdown-btn { color: #fff; }
 .home-page .site-header.is-solid .nav-toggle span { background: #fff; }
 .home-page .site-header.is-solid .logo-mark { background-color: transparent; box-shadow: none; }
+
+/* ===========================================================================
+   One type system: Bodoni Moda only for large headings, Inter for everything
+   else (numbers, prices, labels, small headings). Calmer chips and tags.
+   =========================================================================== */
+strong, b, h4, h5, h6, .value, .day-number, .value-index, .calc-total, .cmp-big, .hero-stats strong, .hub-facts strong, .info-stats strong,
+.cost-item strong, .surprise-day strong, .testimonial-author strong, .duration-ladder-cell, .dl-days, .dl-price, .card-price, .cost,
+.itinerary-meta-bar .value, .itinerary-meta-bar .label, .price-bar-amount, .my-acts h4, .tab-panel h4 {
+  font-family: var(--font-body) !important;
+}
+h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
+.value, .calc-total, .hero-stats strong { font-weight: 500; }
+.day-number { font-weight: 600; }
+
+/* Tags: sentence case, quiet */
+.tag, .tag.terracotta, .tag.tag-drive, .photo-label, .itinerary-cover .tag, .cover-tag {
+  text-transform: none !important; letter-spacing: 0 !important; font-size: 0.78rem !important; font-weight: 500 !important; padding: 4px 10px !important;
+}
+
+/* Card: price appears once (the badge on the photo) */
+.trip-card.has-badge .trip-meta .cost { display: none; }
+.trip-card.has-badge .trip-meta { justify-content: flex-start; }
+
+/* Activity details as plain inline text instead of three pills each */
+.travel-badge, .cost-badge, .time-badge {
+  background: none !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; margin: 6px 18px 0 0 !important;
+  display: inline-flex; width: auto; font-size: 0.84rem; font-weight: 500; color: var(--charcoal-soft) !important; box-shadow: none !important;
+}
+.time-badge { color: var(--charcoal-soft) !important; }
+.trip-meta, .trip-card .trip-meta { border-top: 0 !important; }
+
+/* ===========================================================================
+   Minimal photo cards: tall portrait photo, name + "price / N days" on a
+   gradient, small transport icon, round heart and compare buttons
+   =========================================================================== */
+.trip-card[data-plus] {
+  position: relative; aspect-ratio: 3 / 4; border-radius: 24px !important; overflow: hidden; background: #1d2a26; border: 0 !important; box-shadow: none; padding: 0;
+  display: block; min-height: 0;
+}
+.trip-card[data-plus]:hover { transform: translateY(-4px); box-shadow: var(--shadow-md) !important; }
+.trip-card[data-plus] .photo { position: absolute !important; inset: 0; height: 100% !important; width: 100%; border-radius: 0 !important; margin: 0; }
+.trip-card[data-plus] .photo img { width: 100%; height: 100%; object-fit: cover; }
+.trip-card[data-plus] .photo::after { background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.68) 100%) !important; }
+.trip-card[data-plus] .photo-label { display: none !important; }
+
+/* Old text block is replaced by the overlay; the link stays as a full-card hit area */
+.trip-card[data-plus] .trip-card-body { position: absolute; inset: 0; padding: 0 !important; z-index: 1; }
+.trip-card[data-plus] .trip-card-body > *:not(.trip-meta) { display: none !important; }
+.trip-card[data-plus] .trip-meta { position: static; padding: 0; margin: 0; border: 0 !important; }
+.trip-card[data-plus] .trip-meta > *:not(a) { display: none !important; }
+.trip-card[data-plus] .trip-meta a, .trip-card[data-plus] .trip-meta a.btn {
+  position: static; display: block; width: 0; height: 0; min-height: 0; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; font-size: 0 !important; overflow: visible;
+}
+.trip-card[data-plus] .trip-meta a::before { content: none !important; }
+.trip-card[data-plus] .trip-meta a::after { content: "" !important; position: absolute; inset: 0; margin: 0; z-index: 1; transform: none !important; }
+
+.trip-card[data-plus] .card-info { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 22px 22px; z-index: 2; pointer-events: none; color: #fff; }
+.trip-card[data-plus] .card-title { font-family: var(--font-body); font-size: 1.3rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: #fff; margin: 0 0 6px; text-shadow: 0 1px 8px rgba(0,0,0,0.25); display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-right: 30px; }
+.trip-card[data-plus] .card-sub { margin: 0; font-size: 0.92rem; font-weight: 400; color: rgba(255,255,255,0.92); text-shadow: 0 1px 6px rgba(0,0,0,0.25); }
+.trip-card[data-plus] .card-sub .card-price { position: static; display: inline; padding: 0; background: none !important; color: #fff !important; border: 0; border-radius: 0; box-shadow: none; font-size: inherit; font-weight: 600; font-family: var(--font-body); letter-spacing: 0; }
+.trip-card[data-plus] .card-mode { position: absolute; right: 20px; bottom: 22px; z-index: 2; color: rgba(255,255,255,0.9); display: inline-flex; pointer-events: none; }
+
+/* Round icon buttons on the photo */
+.trip-card[data-plus] .card-heart, .trip-card[data-plus] .card-compare {
+  position: absolute; top: 14px; z-index: 3; width: 38px; height: 38px; min-height: 0; padding: 0; margin: 0; border-radius: 50% !important; display: inline-grid; place-items: center;
+  background: rgba(255,255,255,0.92) !important; color: var(--emerald-dark) !important; border: 0 !important; box-shadow: none; backdrop-filter: none;
+}
+.trip-card[data-plus] .card-heart { right: 14px; left: auto; }
+.trip-card[data-plus] .card-compare { left: 14px; right: auto; width: 38px; }
+.trip-card[data-plus] .card-compare span { display: none; }
+.trip-card[data-plus] .card-compare svg, .trip-card[data-plus] .card-heart svg { width: 18px; height: 18px; }
+.trip-card[data-plus] .card-heart.is-saved, .trip-card[data-plus] .card-compare.is-on { background: var(--emerald-dark) !important; color: #fff !important; }
+.trip-card[data-plus].is-christmas { border-top: 0 !important; }
+
+/* Smaller grids (hubs, related) */
+.hub-grid .trip-card[data-plus] { border-radius: 18px !important; }
+.hub-grid .trip-card[data-plus] .card-title { font-size: 1rem; }
+.hub-grid .trip-card[data-plus] .card-sub { font-size: 0.8rem; }
+.hub-grid .trip-card[data-plus] .card-info { padding: 0 14px 14px; }
+.hub-grid .trip-card[data-plus] .card-mode { right: 12px; bottom: 14px; }
+.hub-grid .trip-card[data-plus] .card-heart, .hub-grid .trip-card[data-plus] .card-compare { width: 32px; height: 32px; top: 10px; }
+.hub-grid .trip-card[data-plus] .card-heart { right: 10px; } .hub-grid .trip-card[data-plus] .card-compare { left: 10px; }
+.trip-card[data-plus] .card-heart:not(.is-saved) svg path { fill: none; stroke: currentColor; stroke-width: 2; }

@@ -27,14 +27,14 @@
     return m ? [parseInt(m[1], 10), parseInt(m[2], 10)] : null;
   }
   function rangeText(lo, hi) {
-    const { symbol, rate, step } = CURRENCIES[code()];
-    const unit = step >= 500 ? 50 : step >= 10 ? 5 : 1;
-    const c = (v) => (Math.round((v * rate) / unit) * unit).toLocaleString("en-US");
-    return symbol + c(lo) + "-" + c(hi);
+    const c = code();
+    return CURRENCIES[c].symbol + convertUsd(lo, c).toLocaleString() + "-" + convertUsd(hi, c).toLocaleString();
   }
 
   /* ---------- Icons (inline, currentColor) ---------- */
   const I = {
+    plane: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 15.5l-8.5-5V5a1.5 1.5 0 00-3 0v5.5l-8.5 5v1.7l8.5-2.2v3.5l-2 1.4v1.4l3.5-.9 3.5.9v-1.4l-2-1.4V15l8.5 2.2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" transform="rotate(45 12 12) scale(.82) translate(2.6 2.6)"/></svg>',
+    car: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 14l1.6-4.4A2 2 0 017.5 8h9a2 2 0 011.9 1.6L20 14v4h-2.2v-1.5H6.2V18H4v-4zM4 14h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="7.8" cy="14" r="1" fill="currentColor"/><circle cx="16.2" cy="14" r="1" fill="currentColor"/></svg>',
     heart: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.8 6.2 4.8c2 0 3.5 1 4.3 2.4.4.7 1.6.7 2 0 .8-1.4 2.3-2.4 4.3-2.4 3.6 0 5.3 3.6 3.8 7-2.1 4.6-9.6 9.2-9.6 9.2z" fill="currentColor"/></svg>',
     search: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
     sunrise: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 18h18M6.5 18a5.5 5.5 0 0111 0M12 5v3M4.6 9.6l2 2M19.4 9.6l-2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -126,12 +126,21 @@
     price.textContent = range ? rangeText(range[0], range[1]) : trip.cost;
     photo.append(price, heart);
     card.classList.add("has-badge");
+    const info = document.createElement("div"); info.className = "card-info";
+    const ctitle = document.createElement("div"); ctitle.className = "card-title"; ctitle.textContent = trip.place;
+    const sub = document.createElement("p"); sub.className = "card-sub";
+        const durTag = Array.from(card.querySelectorAll(".trip-tags .tag")).map((t) => t.textContent.trim()).find((t) => /day|night/i.test(t));
+    sub.append(price); if (durTag) sub.append(" / " + durTag.toLowerCase());
+    info.append(ctitle, sub); card.append(info);
+    const mode = document.createElement("span"); mode.className = "card-mode"; mode.setAttribute("aria-hidden", "true");
+    mode.innerHTML = $(".tag-drive", card) ? I.car : I.plane; card.append(mode);
     // compare toggle
     const body = $(".trip-card-body", card);
     if (body) {
       const cmp = document.createElement("button");
       cmp.type = "button";
       cmp.className = "card-compare";
+      cmp.setAttribute("aria-label", "Compare " + trip.place); cmp.title = "Compare";
       const on = getCmp().includes(id);
       cmp.classList.toggle("is-on", on);
       cmp.innerHTML = I.compare + "<span>" + (on ? "In comparison" : "Compare") + "</span>";
@@ -139,7 +148,7 @@
         e.preventDefault();
         toggleCmp(id);
       });
-      body.appendChild(cmp);
+      photo.appendChild(cmp);
     }
     // destination label: make sure the place is visible even where the card had none
     if (!$(".photo-label", photo)) {

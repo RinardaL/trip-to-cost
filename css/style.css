@@ -3662,3 +3662,7 @@ h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
 .value-card h3 { color: #fff; }
 .value-card p { color: rgba(255, 255, 255, 0.75); max-width: 260px; }
 @media (max-width: 960px) { .value-grid { gap: 36px 28px; } }
+
+/* Season heading: same regular style as the other section headings */
+.season-section .section-head .season-heading { color: var(--emerald-dark); font-weight: 400; max-width: none; }
+.season-section .section-head .season-sub { color: var(--text-muted, #5F6B66); }

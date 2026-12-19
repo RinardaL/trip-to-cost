@@ -296,7 +296,7 @@ async function initGlobe() {
 
   // Destination pins: soft glowing sprites that twinkle like stars, always
   // facing the camera regardless of globe rotation.
-  const pinGlowTexture = createGlowTexture(THREE, "rgba(255,255,255,1)", "rgba(23,184,147,0.65)");
+  const pinGlowTexture = createGlowTexture(THREE, "rgba(255,255,255,1)", "rgba(156,157,112,0.65)");
   const pinMeshes = [];
   DESTINATIONS.forEach((dest) => {
     const pos = latLonToVector3(dest.lat, dest.lon, 1.02, THREE);

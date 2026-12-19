@@ -1317,7 +1317,7 @@ function convertUsd(usdAmount, code) {
    destination pick, e.g. to re-run a live filter. */
 // Lower-cases and strips accents, so "uludag", "tromso" and "malaga" find Uludağ, Tromsø and Málaga.
 function foldText(t) {
-  return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ø/g, "o").replace(/ł/g, "l").replace(/đ/g, "d").replace(/ß/g, "ss");
+  return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ø/g, "o").replace(/ł/g, "l").replace(/đ/g, "d").replace(/ß/g, "ss").replace(/([a-z])\1/g, "$1"); // doubled letters count once, so "viena" finds Vienna
 }
 
 function attachTripAutocomplete(input, onSelect) {

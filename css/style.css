@@ -3684,3 +3684,6 @@ h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
 @media (min-width: 1100px) {
   .browse-grid:not(.hub-grid) { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 }
+
+/* Search and filters: hidden cards must stay hidden (the square card sets display: block) */
+.trip-card.is-hidden, .trip-card[data-plus].is-hidden { display: none !important; }

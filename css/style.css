@@ -3679,3 +3679,8 @@ h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
 .pill-btn.pill-ghost, .compare-tools .pill-btn.pill-ghost, .meta-actions .pill-btn.pill-ghost, .text-action, .my-acts-add { color: #684C36 !important; }
 .text-action.is-saved, .pill-ghost.is-on { color: #423F3C !important; }
 .meta-actions button.text-action:not(.is-saved), button.text-action:not(.is-saved) { color: #684C36 !important; }
+
+/* Four cards per row on wide screens */
+@media (min-width: 1100px) {
+  .browse-grid:not(.hub-grid) { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+}

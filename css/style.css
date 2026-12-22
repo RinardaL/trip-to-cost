@@ -3687,3 +3687,25 @@ h4, h5, h6 { font-weight: 600; letter-spacing: 0; }
 
 /* Search and filters: hidden cards must stay hidden (the square card sets display: block) */
 .trip-card.is-hidden, .trip-card[data-plus].is-hidden { display: none !important; }
+
+/* ---------- Plan B chat ---------- */
+.planb-open { position: fixed; right: 18px; bottom: 18px; z-index: 1200; padding: 13px 20px; border-radius: 999px; background: #684C36; color: #FBF8F4; font: 500 0.88rem/1.2 var(--font-body); box-shadow: 0 8px 24px rgba(42, 36, 30, 0.25); }
+.planb { position: fixed; right: 18px; bottom: 18px; z-index: 1300; display: flex; flex-direction: column; gap: 12px; width: min(370px, calc(100vw - 36px)); max-height: min(600px, calc(100vh - 110px)); padding: 16px; border-radius: 20px; background: #F7F3EE; color: #423F3C; box-shadow: 0 16px 48px rgba(42, 36, 30, 0.28); font-family: var(--font-body); }
+.planb[hidden], .planb-open[hidden] { display: none; }
+.planb-head { display: flex; align-items: center; justify-content: space-between; }
+.planb-head strong { font-weight: 600; font-size: 1rem; }
+.planb-close { width: 32px; height: 32px; border-radius: 50%; background: #E4DBCF; color: #423F3C; font-size: 1.2rem; line-height: 1; }
+.planb-log { flex: 1; min-height: 80px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.planb-msg { margin: 0; padding: 10px 13px; border-radius: 14px; font-size: 0.9rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.planb-msg.is-bot { align-self: flex-start; background: #EEE7DE; }
+.planb-msg.is-user { align-self: flex-end; max-width: 85%; background: #606742; color: #FBF8F4; }
+.planb-msg a { color: #684C36; font-weight: 600; text-decoration: underline; }
+.planb-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.planb-chip { padding: 7px 12px; border-radius: 999px; background: #E4DBCF; color: #423F3C; font-size: 0.78rem; font-weight: 500; }
+.planb-form { display: flex; gap: 8px; }
+.planb-form input { flex: 1; min-width: 0; padding: 11px 14px; border: 0; border-radius: 999px; background: #EEE7DE; color: #423F3C; font-size: 16px; }
+.planb-send { padding: 0 18px; border-radius: 999px; background: #606742; color: #FBF8F4; font-size: 0.85rem; font-weight: 500; }
+.planb-send:disabled { opacity: 0.55; }
+.planb-note { margin: 0; font-size: 0.72rem; line-height: 1.4; color: #6F6963; }
+@media (max-width: 720px) { body.has-price-bar .planb-open { bottom: 88px; } .planb { right: 12px; bottom: 12px; width: calc(100vw - 24px); max-height: calc(100vh - 90px); } }
+@media print { .planb, .planb-open { display: none !important; } }

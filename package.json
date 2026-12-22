@@ -5,5 +5,8 @@
   "private": true,
   "scripts": {
     "start": "npx --yes serve -l 3000 ."
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
   }
 }
